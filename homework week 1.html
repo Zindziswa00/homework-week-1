@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pinetown Weather Forecast</title>
+  <style>
+    body {
+      background-color: white;
+      font-family: Georgia, serif;
+      font-size: 18px;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #333;
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #555;
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .forecast {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 30px 0;
+      flex-wrap: wrap;
+    }
+
+    .day {
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      width: 180px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .day:hover {
+      background-color: #ffe5b4; /* Light orange on hover */
+      transform: scale(1.05);
+    }
+
+    .day h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    .icon {
+      font-size: 40px;
+      margin: 10px 0;
+    }
+
+    .change-btn {
+      display: inline-block;
+      margin: 30px 0 20px;
+      padding: 12px 30px;
+      background-color: #1E90FF; /* Blue */
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      border: 2px solid #1E90FF;
+      border-radius: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .change-btn:hover {
+      background-color: white;
+      color: #1E90FF;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 16px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pinetown Weather Forecast</h1>
+  <p class="subtitle">Your local 4-day weather update</p>
+
+  <div class="forecast">
+    <div class="day">
+      <h2>Today</h2>
+      <div class="icon">☀️</div>
+      <p>Sunny</p>
+    </div>
+    <div class="day">
+      <h2>Tomorrow</h2>
+      <div class="icon">🌧️</div>
+      <p>Drizzling</p>
+    </div>
+    <div class="day">
+      <h2>Saturday</h2>
+      <div class="icon">⛅</div>
+      <p>Sun behind the clouds</p>
+    </div>
+    <div class="day">
+      <h2>Sunday</h2>
+      <div class="icon">☀️</div>
+      <p>Sunny</p>
+    </div>
+  </div>
+
+  <a href="#" class="change-btn">Change City</a>
+
+  <footer>
+    <p>Code by Zindziswa Mndaweni</p>
+  </footer>
+</body>
+</html>
